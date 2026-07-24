@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+/* 1. Import tema default dari Flowbite */
+@import "flowbite/src/themes/default";
+
+/* 2. Load plugin Flowbite */
+@plugin "flowbite/plugin";
+
+/* 3. Scan file Flowbite biar class CSS-nya ke-generate */
+@source "../node_modules/flowbite";
